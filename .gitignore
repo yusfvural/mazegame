@@ -1,0 +1,5 @@
+/mazegame/node_modules/
+/mazegame/.env
+~$*.docx
+.DS_Store
+Thumbs.db
